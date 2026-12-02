@@ -6,7 +6,7 @@ This project will help you **discover** what the **micro:bit** can do.
 
 Do you ever find yourself wondering what activity to do next? You can use the micro:bit to help you decide! 
 
-In this project, you will to make a **random hobby selector**. 
+In this project, you will make a **random hobby selector**. 
 
 You will: 
 + Make the micro:bit light up and display images
@@ -132,7 +132,7 @@ In this example, we have chosen the `X` icon.
 
 ![The microbit simulator displaying an 'X' icon on its LEDs with the code blocks showing on the right.](images/led-display.png)
 
-Well done! You've made the micro:bit to do something!
+Well done! You've made the micro:bit do something!
 
 --- /task ---
 
@@ -494,7 +494,7 @@ When you have downloaded your program to your micro:bit, it will run immediately
 
 ### Completed project
 
-If you want to check your code you can can find [the completed project here](https://makecode.microbit.org/S47133-08356-20146-01355){:target="_blank"}.
+If you want to check your code you can find [the completed project here](https://makecode.microbit.org/S47133-08356-20146-01355){:target="_blank"}.
 
 ### Upgrade your project
 
