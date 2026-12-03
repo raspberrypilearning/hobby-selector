@@ -326,7 +326,7 @@ Now click on the `-` symbol next to the `else`{:class='microbitlogic'} to remove
 
 Right click on the whole `=`{:class='microbitlogic'} block in the first `if`{:class='microbitlogic'} block. 
 
-Click just to the left of the activity variable, or just to the right of the value `0`, to make sure you select the whole block.
+Click just to the left of the activity variable, or just to the right of the value `1`{:class='microbitlogic'}, to make sure you select the whole block.
 
 Click **Duplicate** to make a copy.
 
