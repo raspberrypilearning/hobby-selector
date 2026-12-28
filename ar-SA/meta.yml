@@ -1,0 +1,10 @@
+title: مُنتقِي الهوايات
+hero_image: images/banner.png
+description: دع جهاز micro:bit يختار لك هواية
+version: 4
+listed: true
+copyedit: true
+last_tested: "2023-08-01"
+steps:
+  - 
+    title: اختر هواياتك عشوائياً!
